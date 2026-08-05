@@ -12,6 +12,18 @@ information on "qcom,pmic_glink" device which is used in the example below.
 	Value type: <stringlist>
 	Definition: must be "qcom,battery-charger"
 
+- xiaomi,side-pen-charging:
+	Usage: optional
+	Value type: <bool>
+	Definition: The charger firmware supports a side-mounted stylus charger
+		    and its Hall sensors.
+
+- xiaomi,wireless-reverse-charging:
+	Usage: optional
+	Value type: <bool>
+	Definition: The board supports sharing power through its reverse
+		    wireless charging coil.
+
 - qcom,thermal-mitigation:
 	Usage: optional
 	Value type: <prop-encoded-array>
